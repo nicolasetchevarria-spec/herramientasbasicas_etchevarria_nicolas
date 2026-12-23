@@ -1,8 +1,9 @@
 # Análisis Histórico de Precios y Volatilidad del S&P 500 (2014–2017)
 
 **Curso:** Herramientas Básicas para el Análisis de Datos – UTN BA  
-**Integrantes:** Nicolás Etchevarría
+**Integrante:** Nicolás Etchevarría
 
+*Nota: Se actualizó el nombre del archivo principal del notebook para reflejar la entrega individual tras la disolución del grupo original.*
 ## Objetivo y Pregunta Principal
 El objetivo de este proyecto es analizar el comportamiento bursátil de las empresas que integran el índice **S&P 500** entre 2014 y 2017. Nuestra pregunta principal es: **¿Cómo evolucionaron los precios de cierre, el volumen negociado y la volatilidad diaria de las principales acciones del S&P 500 durante este período?**
 
