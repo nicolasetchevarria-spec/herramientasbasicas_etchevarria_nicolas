@@ -25,3 +25,6 @@ Se utilizó el conjunto de datos público **S&P 500 Stock Prices (2014–2017)**
 * [Notebook de Análisis en Python (`/notebooks/`)](./notebooks/)
 * [Dashboard Power BI (`dashboard_sp500.pbix`)](./dashboard_sp500.pbix)
 * [Captura del Dashboard (`dashboard_sp500.PNG.png`)](./dashboard_sp500.PNG.png)
+* [Dashboard Interactivo Actualizado (2 Hojas)](./dashboard_sp500_completo.pbix)
+* [Captura del Dashboard - Resumen General Actualizado](./dashboard_sp500_color.PNG.png)
+* [Captura del Dashboard - Dispersión y Riesgo](./dashboard_dispersion.PNG.png)
